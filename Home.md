@@ -5,4 +5,4 @@ This is a simple processing (PDE) program that enables a UI for sensor data trac
 Regions can be selected and a correlated value can be sent via serial.
 
 
-![](http://imgur.com/jvt3qCW)
+![](http://i.imgur.com/jvt3qCW.png)
